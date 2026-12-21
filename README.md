@@ -31,7 +31,7 @@ Robotics and web developer based in Yogyakarta. I'm currently building a six-leg
 
 <img src="https://skillicons.dev/icons?i=nodejs,laravel&theme=dark" width="106" height="48" alt="Icons for Node.js and Laravel">
 
-**Robotics:** ROS 2 Jazzy Jalisco (currently learning)
+**Robotics:** ROS 2 Jazzy Jalisco
 
 <!--
   Official ROS 2 Jazzy Jalisco release logo from the ROS 2 documentation repository (Open Robotics).

@@ -7,7 +7,9 @@
   pink #FF6FAE, lavender #B9A8FF, blue #2A2AFF. Text on every colored block is black or white
   (contrast >7:1). Colors are used as blocks, not gradients or glow.
 
-  Identity motif: a six-legged robot drawn from simple shapes (assets/hero.svg), tied to the owner's project.
+  Identity motif: the owner's chosen portrait redrawn as code characters (lime and white on black, Anonymous style),
+  with no frame or background so it blends into the hero (assets/hero.svg). The art is text inside the SVG,
+  so hero.svg is the only file to replace if the picture changes.
 
   Decisions:
   - The title and the three section titles are images with alt text (inside h1/h2), so the page
@@ -19,8 +21,7 @@
   To change a title, edit the text inside the matching .svg file and the alt attribute here.
 -->
 
-<h1><img src="assets/hero.svg" width="1000" height="320" alt="Hi, I'm Fahmi"></h1>
-
+<h1><img src="assets/hero.svg" width="1000" height="320" alt="Hi, I'm Murphy"></h1>
 
 
 <div align="center">
@@ -36,6 +37,7 @@
 <img src="https://skillicons.dev/icons?i=js,py,c,cpp,php,rust,html,css,react,tailwind,nodejs,laravel,git,docker,vscode,linux&perline=8&theme=dark" width="454" height="106" alt="Icons for JavaScript, Python, C, C++, PHP, Rust, HTML, CSS, React, Tailwind CSS, Node.js, Laravel, Git, Docker, VS Code, and Linux">
 
 ⠀
+
 <!--
   Official ROS 2 Jazzy Jalisco release logo from the ROS 2 documentation repository (Open Robotics).
   If the image does not show up, download the logo, save it in the assets folder as ros2-jazzy.png,

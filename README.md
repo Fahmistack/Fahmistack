@@ -21,25 +21,16 @@
 
 <h1><img src="assets/hero.svg" width="1000" height="320" alt="Hi, I'm Fahmi"></h1>
 
-Robotics and web developer based in Yogyakarta. I'm currently building a six-legged robot and learning ROS 2 Jazzy, with an interest in computer vision.
 
 [Email](mailto:fahmisatyaa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fahmi-satya-haqqi) · [Portfolio](https://portfoliofahmii.netlify.app/) · [Repositories](https://github.com/Fahmistack?tab=repositories)
 
 <h2><img src="assets/sec-tech.svg" width="1000" height="84" alt="Tech Stack"></h2>
 
-**Languages:** JavaScript, Python, C, C++, PHP, Rust
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,py,c,cpp,php,rust&theme=dark" width="338" height="48" alt="Icons for JavaScript, Python, C, C++, PHP, and Rust">
+<img src="https://skillicons.dev/icons?i=js,py,c,cpp,php,rust,html,css,react,tailwind,nodejs,laravel,git,docker,vscode,linux&perline=8&theme=dark" width="454" height="106" alt="Icons for JavaScript, Python, C, C++, PHP, Rust, HTML, CSS, React, Tailwind CSS, Node.js, Laravel, Git, Docker, VS Code, and Linux">
 
-**Frontend:** HTML, CSS, React, Tailwind CSS
-
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark" width="222" height="48" alt="Icons for HTML, CSS, React, and Tailwind CSS">
-
-**Backend:** Node.js, Laravel
-
-<img src="https://skillicons.dev/icons?i=nodejs,laravel&theme=dark" width="106" height="48" alt="Icons for Node.js and Laravel">
-
-**Robotics:** ROS 2 Jazzy Jalisco 
+ㅤ
 
 <!--
   Official ROS 2 Jazzy Jalisco release logo from the ROS 2 documentation repository (Open Robotics).
@@ -48,9 +39,9 @@ Robotics and web developer based in Yogyakarta. I'm currently building a six-leg
 -->
 <img src="https://raw.githubusercontent.com/ros2/ros2_documentation/rolling/source/Releases/jazzy-small.png" height="64" alt="Official ROS 2 Jazzy Jalisco logo">
 
-**Tools:** Git, Docker, VS Code, Linux
 
-<img src="https://skillicons.dev/icons?i=git,docker,vscode,linux&theme=dark" width="222" height="48" alt="Icons for Git, Docker, VS Code, and Linux">
+
+</div>
 
 <h2><img src="assets/sec-activity.svg" width="1000" height="84" alt="GitHub Activity"></h2>
 

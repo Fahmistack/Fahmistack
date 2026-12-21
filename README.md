@@ -21,8 +21,11 @@
 
 <h1><img src="assets/hero.svg" width="1000" height="320" alt="Hi, I'm Fahmi"></h1>
 
+<div align="center">
 
 [Email](mailto:fahmisatyaa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fahmi-satya-haqqi) · [Portfolio](https://portfoliofahmii.netlify.app/) · [Repositories](https://github.com/Fahmistack?tab=repositories)
+
+</div>
 
 <h2><img src="assets/sec-tech.svg" width="1000" height="84" alt="Tech Stack"></h2>
 
@@ -30,7 +33,7 @@
 
 <img src="https://skillicons.dev/icons?i=js,py,c,cpp,php,rust,html,css,react,tailwind,nodejs,laravel,git,docker,vscode,linux&perline=8&theme=dark" width="454" height="106" alt="Icons for JavaScript, Python, C, C++, PHP, Rust, HTML, CSS, React, Tailwind CSS, Node.js, Laravel, Git, Docker, VS Code, and Linux">
 
-ㅤ
+⠀
 
 <!--
   Official ROS 2 Jazzy Jalisco release logo from the ROS 2 documentation repository (Open Robotics).
